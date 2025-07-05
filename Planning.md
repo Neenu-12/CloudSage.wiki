@@ -10,6 +10,7 @@ Frontend
 - Explore similar products around this
 - Fallbacks for everything after doing above point
 - Lookout for AWS EC2 metrics
+
 Backend
 - Move the solution to AWS
 - Lookout for AWS EC2 metrics
